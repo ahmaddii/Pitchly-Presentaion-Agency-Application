@@ -2,14 +2,14 @@
 # My React App
 
 This is a React application built with [React](https://reactjs.org/).  
-It demonstrates [briefly describe what your project does — e.g., a portfolio site, a to-do app, a video player, etc.].
+It demonstrates Corporate Buisness Application Site
 
 ## Features
 
-- Feature 1 (e.g., Responsive design)
-- Feature 2 (e.g., Interactive components)
-- Feature 3 (e.g., API integration)
-- Feature 4 (optional)
+- Feature 1 Responsive design)
+- Feature 2 Interactive components)
+- Feature 3 API integration)
+- Feature 4 Dynamic UI Animations
 
 ## Installation
 
